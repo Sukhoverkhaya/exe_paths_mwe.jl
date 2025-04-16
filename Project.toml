@@ -3,7 +3,11 @@ uuid = "6b072e2b-cf01-4d79-9562-a2a4691ae487"
 authors = ["Sukhoverkhaya <90982979+Sukhoverkhaya@users.noreply.github.com> and contributors"]
 version = "1.0.0-DEV"
 
+[deps]
+RelocatableFolders = "05181044-ff0b-4ac5-8273-598c1e38db00"
+
 [compat]
+RelocatableFolders = "1.0.1"
 julia = "1.6.7"
 
 [extras]

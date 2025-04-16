@@ -2,5 +2,5 @@ using exe_paths_mwe
 using Test
 
 @testset "exe_paths_mwe.jl" begin
-    # Write your tests here.
+    @test contains(exe_paths_mwe.MY_PATH, pwd())
 end
